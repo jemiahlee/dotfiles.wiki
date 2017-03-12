@@ -29,3 +29,7 @@ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB8
 \curl -sSL https://get.rvm.io | bash -s stable
 rvm install ruby-2.3
 ```
+12. Go to System Settings -> Users & Groups -> <your user> -> Login Items and make sure that
+    a. iTunes isn't getting started
+    b. Flycut starts at login
+    c. SizeUp starts at login

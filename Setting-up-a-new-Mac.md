@@ -13,13 +13,14 @@
 8. Automatically switching between WiFi and Desk Ethernet: [ControlPlane](http://www.controlplaneapp.com/)
 9. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
 10. Install homebrew if it's not already installed (You can run "brew list" on the command line to see whether it's already installed):
-    ```
+```
+# This will also likely attempt to install the Xcode command-line tools.
+
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
   
 # after you've installed it
 brew tap homebrew/dupes
-brew install wget python node coreutils homebrew/dupes/grep the_silver_searcher gitlibxml2 gpg
-# This will also likely attempt to install the Xcode command-line tools.
+brew install wget python node coreutils homebrew/dupes/grep the_silver_searcher git libxml2 gpg
 ```
 
 11. Install RVM (Ruby version manager)

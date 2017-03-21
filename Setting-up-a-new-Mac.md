@@ -13,9 +13,7 @@
 8. More powerful git commands with [scm_breeze](https://github.com/ndbroadbent/scm_breeze) (installed with my dotfiles, if you use them)
 9. Automatically switching between WiFi and Desk Ethernet: [ControlPlane](http://www.controlplaneapp.com/)
 10. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
-11. Install homebrew if it's not already installed (You can run "brew list" on the command line to see whether it's already installed):
-
-    ```
+11. Install homebrew if it's not already installed (You can run "brew list" on the command line to see whether it's already installed):    ```
 # This will also likely attempt to install the Xcode command-line tools.
 
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -24,9 +22,7 @@
 brew tap homebrew/dupes
 brew install wget python node coreutils homebrew/dupes/grep the_silver_searcher git libxml2 gpg
 ```
-12. Install RVM (Ruby version manager):
-
-    ```
+12. Install RVM (Ruby version manager):    ```
 gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 \curl -sSL https://get.rvm.io | bash -s stable
 rvm install ruby-2.3

@@ -14,6 +14,7 @@
 9. Automatically switching between WiFi and Desk Ethernet: [ControlPlane](http://www.controlplaneapp.com/)
 10. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
 11. Install homebrew if it's not already installed (You can run "brew list" on the command line to see whether it's already installed):
+
     ```
 # This will also likely attempt to install the Xcode command-line tools.
 

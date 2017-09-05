@@ -17,7 +17,7 @@
 
         # This will also likely attempt to install the Xcode command-line tools.
 
-        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
   
         # after you've installed it
         brew tap homebrew/dupes

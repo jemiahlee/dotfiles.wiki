@@ -5,7 +5,7 @@
   - [DHC REST Client](https://chrome.google.com/webstore/detail/dhc-rest-client/aejoelaoggembcahagimdiliamlcdmfm)
   - [JIRA link maker](https://github.com/jemiahlee/jira-link-extension) (clone or fork this, and then import it locally as a dev extension)
 2. Terminal - [iTerm2](https://www.iterm2.com/)
-3. Editor - [MacVim](https://github.com/macvim-dev/macvim/releases)
+3. Editor - ~[MacVim](https://github.com/macvim-dev/macvim/releases)~ I just install this from homebrew now.
 4. Window management - [SizeUp](http://www.irradiatedsoftware.com/sizeup/) ($13 for the non-trial version; I've found this to be more reliable than ShiftIt, though it is free)
 5. Clipboard tool - [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12) (Free)
 6. Colors for terminal and tools that are easier on the eyes - [Solarized](http://ethanschoonover.com/solarized)

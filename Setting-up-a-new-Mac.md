@@ -20,7 +20,7 @@
         /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
   
         # after you've installed it
-        brew install wget python node coreutils grep the_silver_searcher git libxml2 gpg enscript
+        brew install wget python node coreutils grep the_silver_searcher git libxml2 gpg enscript gnu-tar
         brew cask install caskroom/cask/java macvim mactex iTerm2
 
 12. Install RVM (Ruby version manager):

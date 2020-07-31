@@ -17,7 +17,7 @@
 
         # This will also likely attempt to install the Xcode command-line tools.
 
-        /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+        /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
   
         # after you've installed it
         brew install wget python node coreutils grep the_silver_searcher git libxml2 gpg enscript gnu-tar python@3

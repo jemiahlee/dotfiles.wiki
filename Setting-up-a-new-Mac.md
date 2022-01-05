@@ -7,12 +7,11 @@
 2. Terminal - [iTerm2](https://www.iterm2.com/)
 3. Window management - [SizeUp](http://www.irradiatedsoftware.com/sizeup/) ($13 for the non-trial version; you could use Rectangle instead, since it is free)
 4. Clipboard tool - [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12) (Free)
-5. Colors for terminal and tools that are easier on the eyes - [Solarized](http://ethanschoonover.com/solarized)
-6. Install dotfiles. Don't have dotfiles? You should! Feel free to [start with mine](https://github.com/jemiahlee/dotfiles) (I end up installing this in both my vagrant shell and my local shell)
-7. More powerful git commands with [scm_breeze](https://github.com/ndbroadbent/scm_breeze) (installed with my dotfiles, if you use them)
-8. Automatically switching between WiFi and Desk Ethernet: [ControlPlane](http://www.controlplaneapp.com/)
-9. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
-10. Install homebrew if it's not already installed (You can run "brew list" on the command line to see whether it's already installed):
+5. Install dotfiles. Don't have dotfiles? You should! Feel free to [start with mine](https://github.com/jemiahlee/dotfiles) (I end up installing this in both my vagrant shell and my local shell)
+6. More powerful git commands with [scm_breeze](https://github.com/ndbroadbent/scm_breeze) (installed with my dotfiles, if you use them)
+7. Automatically switching between WiFi and Desk Ethernet: [ControlPlane](http://www.controlplaneapp.com/)
+8. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
+9. Install homebrew if it's not already installed (You can run "brew list" on the command line to see whether it's already installed):
 
         # This will also likely attempt to install the Xcode command-line tools.
 
@@ -22,13 +21,13 @@
         brew install wget node coreutils grep the_silver_searcher git libxml2 gpg enscript gnu-tar findutils python@3
         brew cask install java macvim mactex iTerm2
 
-11. Install RVM (Ruby version manager):
+10. Install RVM (Ruby version manager):
 
         gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
         \curl -sSL https://get.rvm.io | bash -s stable
         rvm install ruby-2.7.2
 
-12. Go to System Settings -> Users & Groups -> <your user> -> Login Items and make sure that
+11. Go to System Settings -> Users & Groups -> <your user> -> Login Items and make sure that
     1. iTunes isn't getting started
     2. Flycut starts at login
     3. SizeUp starts at login

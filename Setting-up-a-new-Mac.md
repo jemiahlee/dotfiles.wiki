@@ -7,6 +7,7 @@
     $ brew install wget node coreutils grep the_silver_searcher git libxml2 gpg enscript gnu-tar findutils python@3
     $ brew install --cask iterm2 mactex macvim
     $ mkdir projects; cd projects; git clone git@github.com:jemiahlee/dotfiles; cd dotfiles; ./install.sh
+    $ chsh     # follow prompts to use /bin/bash
 ```
 
 2. close Terminal, never use it again.

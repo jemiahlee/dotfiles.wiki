@@ -1,11 +1,13 @@
 1. Open Terminal
 
->    $ mkdir .ssh; chmod 700 .ssh; cp $SSH_KEY_DIR/id_rsa* .ssh; chmod 600 .ssh/id_rsa
->    $ eval `ssh-agent`; ssh-add ~/.ssh/id_rsa
->    $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
->    $ brew install wget node coreutils grep the_silver_searcher git libxml2 gpg enscript gnu-tar findutils python@3
->    $ brew install --cask iterm2 mactex macvim
->    $ mkdir projects; cd projects; git clone git@github.com:jemiahlee/dotfiles; cd dotfiles; ./install.sh
+```shell
+    $ mkdir .ssh; chmod 700 .ssh; cp $SSH_KEY_DIR/id_rsa* .ssh; chmod 600 .ssh/id_rsa
+    $ eval `ssh-agent`; ssh-add ~/.ssh/id_rsa
+    $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    $ brew install wget node coreutils grep the_silver_searcher git libxml2 gpg enscript gnu-tar findutils python@3
+    $ brew install --cask iterm2 mactex macvim
+    $ mkdir projects; cd projects; git clone git@github.com:jemiahlee/dotfiles; cd dotfiles; ./install.sh
+```
 
 2. close Terminal, never use it again.
 3. Browser: [Chrome](https://www.google.com/chrome/browser/desktop/)

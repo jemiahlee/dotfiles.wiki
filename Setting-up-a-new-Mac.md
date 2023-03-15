@@ -23,3 +23,4 @@
 
 8. Start Flycut, make sure that it starts at login (in preferences)
 9. Start sizeup, make sure that it starts at login (in preferences)
+10. Install [PySol FC](https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.0/PySolFC_2.20.0.dmg/download) to have something to do.

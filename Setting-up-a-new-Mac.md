@@ -27,4 +27,6 @@
 11. Install [LiceCap](https://www.cockos.com/licecap/) for screen capture into GIFs.
 12. Turn off text replacement
 
-     defaults write -g WebAutomaticTextReplacementEnabled -bool false
+```shell
+     $ defaults write -g WebAutomaticTextReplacementEnabled -bool false
+```

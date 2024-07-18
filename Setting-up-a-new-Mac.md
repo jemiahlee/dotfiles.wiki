@@ -28,5 +28,5 @@
 12. Turn off text replacement
 
 ```shell
-     $ defaults write -g WebAutomaticTextReplacementEnabled -bool false
+    $ defaults write -g WebAutomaticTextReplacementEnabled -bool false
 ```

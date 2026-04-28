@@ -4,10 +4,11 @@
     $ mkdir .ssh; chmod 700 .ssh; cp $SSH_KEY_DIR/id_rsa* .ssh; cp $SSH_KEY_DIR/id_ed25519* .ssh;chmod 600 .ssh/id_rsa; chmod 600 .ssh/id_ed25519
     $ eval `ssh-agent`; ssh-add ~/.ssh/id_rsa
     $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-    $ brew install wget node coreutils grep git libxml2 gpg enscript gnu-tar findutils python@3 ripgrep qsv
+    $ brew install wget node coreutils grep git libxml2 gpg enscript gnu-tar findutils python@3 ripgrep qsv pipx xar
     $ brew install --cask iterm2 macvim mactex
     $ mkdir projects; cd projects; git clone git@github.com:jemiahlee/dotfiles; cd dotfiles; ./install.sh
     $ chsh     # follow prompts to use /bin/bash
+    $ pipx install termgraph
 ```
 
 2. close Terminal, never use it again.

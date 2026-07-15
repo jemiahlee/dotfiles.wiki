@@ -24,9 +24,10 @@
 
 8. Start Flycut, make sure that it starts at login (in preferences)
 9. Start sizeup, make sure that it starts at login (in preferences)
-10. Install [PySol FC](https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.0/PySolFC_2.20.0.dmg/download) to have something to do.
-11. Install [LiceCap](https://www.cockos.com/licecap/) for screen capture into GIFs.
-12. Turn off text replacement
+10. Start hammerspoon, configure it to start at login.
+11. Install [PySol FC](https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.0/PySolFC_2.20.0.dmg/download) to have something to do.
+12. Install [LiceCap](https://www.cockos.com/licecap/) for screen capture into GIFs.
+13. Turn off text replacement
 
 ```shell
     $ defaults write -g WebAutomaticTextReplacementEnabled -bool false

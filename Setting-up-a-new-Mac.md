@@ -13,21 +13,20 @@
 
 2. close Terminal, never use it again.
 3. Browser: [Chrome](https://www.google.com/chrome/browser/desktop/)
-4. Window management - [SizeUp](http://www.irradiatedsoftware.com/sizeup/) ($13 for the non-trial version; you could use Rectangle instead, since it is free)
-5. Clipboard tool - [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12) (Free)
-6. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
-7. Install RVM (Ruby version manager):
+4. Clipboard tool - [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12) (Free)
+5. Screensavers, if you care about that kind of thing: [xscreensaver](https://www.jwz.org/xscreensaver/download.html)
+6. Install RVM (Ruby version manager):
 
         gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
         \curl -sSL https://get.rvm.io | bash -s stable
         rvm install ruby-2.7.2
 
-8. Start Flycut, make sure that it starts at login (in preferences)
-9. Start sizeup, make sure that it starts at login (in preferences)
-10. Start hammerspoon, configure it to start at login.
-11. Install [PySol FC](https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.0/PySolFC_2.20.0.dmg/download) to have something to do.
-12. Install [LiceCap](https://www.cockos.com/licecap/) for screen capture into GIFs.
-13. Turn off text replacement
+7. Start Flycut, make sure that it starts at login (in preferences)
+8. Start sizeup, make sure that it starts at login (in preferences)
+9. Start hammerspoon, configure it to start at login.
+10. Install [PySol FC](https://sourceforge.net/projects/pysolfc/files/PySolFC/PySolFC-2.20.0/PySolFC_2.20.0.dmg/download) to have something to do.
+11. Install [LiceCap](https://www.cockos.com/licecap/) for screen capture into GIFs.
+12. Turn off text replacement
 
 ```shell
     $ defaults write -g WebAutomaticTextReplacementEnabled -bool false

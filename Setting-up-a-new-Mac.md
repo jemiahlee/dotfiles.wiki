@@ -5,7 +5,7 @@
     $ eval `ssh-agent`; ssh-add ~/.ssh/id_rsa
     $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     $ brew install wget node coreutils grep git libxml2 gpg enscript gnu-tar findutils python@3 ripgrep qsv pipx xan
-    $ brew install --cask iterm2 macvim mactex
+    $ brew install --cask iterm2 macvim mactex hammerspoon
     $ mkdir projects; cd projects; git clone git@github.com:jemiahlee/dotfiles; cd dotfiles; ./install.sh
     $ chsh     # follow prompts to use /bin/bash
     $ pipx install termgraph

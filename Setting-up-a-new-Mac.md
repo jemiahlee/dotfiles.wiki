@@ -31,3 +31,4 @@
 ```shell
     $ defaults write -g WebAutomaticTextReplacementEnabled -bool false
 ```
+13. Turn off window maximization when dragging to the top of the screen. `System settings -> Desktop & Dock -> uncheck Drag windows to menu bar to fill screen`
